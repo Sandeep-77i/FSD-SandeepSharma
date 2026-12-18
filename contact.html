@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Get in touch with me about junior full stack developer opportunities."
+    />
+    <title>Contact | Developer ePortfolio</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/favicon.jpeg" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="progress"></div>
+    <div id="nav"></div>
+    <header class="page-head">
+      <div class="container">
+        <h1>Contact me</h1>
+        <p class="lead mb-0">
+          Have a project, a job opportunity or a question? Send me a message.
+        </p>
+      </div>
+    </header>
+    <main class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="card-x p-4 mb-3">
+            <div class="d-flex gap-3 mb-3">
+              <div class="icon-box"><i class="bi bi-envelope"></i></div>
+              <div>
+                <b>Email</b><br /><a href="mailto:iamsandyy77@gmail.com"
+                  >iamsandyy77@gmail.com</a
+                >
+              </div>
+            </div>
+            <div class="d-flex gap-3 mb-3">
+              <div class="icon-box"><i class="bi bi-geo-alt"></i></div>
+              <div><b>Address</b><br />Bharatpur-5, Chitwan</div>
+            </div>
+            <div class="d-flex gap-3">
+              <div class="icon-box"><i class="bi bi-mortarboard"></i></div>
+              <div><b>College</b><br />ISMT College, Chitwan</div>
+            </div>
+          </div>
+          <div class="accordion" id="faq">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#q1"
+                >
+                  What roles am I looking for?
+                </button>
+              </h2>
+              <div
+                id="q1"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#faq"
+              >
+                <div class="accordion-body">
+                  Junior full stack developer and web developer positions. I am
+                  a student at ISMT College, Chitwan.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#q2"
+                >
+                  How fast do I reply?
+                </button>
+              </h2>
+              <div
+                id="q2"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faq"
+              >
+                <div class="accordion-body">
+                  Usually within one working day.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="card-x p-4">
+            <h4 class="mb-3">Send a message</h4>
+            <form id="contactForm" class="row g-3" novalidate>
+              <div class="col-md-6">
+                <label class="form-label" for="cn">Name</label
+                ><input
+                  id="cn"
+                  name="name"
+                  class="form-control"
+                  required
+                  minlength="2"
+                />
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="ce">Email</label
+                ><input
+                  id="ce"
+                  name="email"
+                  type="email"
+                  class="form-control"
+                  required
+                />
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="cm">Message</label
+                ><textarea
+                  id="cm"
+                  name="message"
+                  rows="5"
+                  class="form-control"
+                  required
+                  minlength="10"
+                ></textarea>
+                <div class="invalid-feedback">
+                  Write at least 10 characters.
+                </div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-brand">Send message</button>
+              </div>
+            </form>
+            <div id="contactOut"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div id="foot"></div>
+    <button id="toTop" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
